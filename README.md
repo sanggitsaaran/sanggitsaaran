@@ -123,10 +123,10 @@ An Android assistant for visually impaired users. IRIS combines YOLOv8 for objec
 [Explore the food monitoring system →](https://github.com/sanggitsaaran/Smart-IoT-ML-System-for-Food_Monitoring)
 
 <details>
-<summary><b>Selected coursework in reinforcement learning and computer vision</b></summary>
+<summary><b>Selected coursework in reinforcement learning and time series analysis</b></summary>
 
-- **LLM inference scheduling** — We explored how to use a reinforcement learning scheduler to assign inference jobs across H100 and A100 GPUs, balancing throughput against heat buildup.
-- **3D brain tumor segmentation** — We paired predicted tumor boundaries with uncertainty estimates to show where the model was least confident.
+- **[LLM inference scheduling](https://github.com/sanggitsaaran/RL-LLM-Inference-Scheduler)** — We explored how to use a reinforcement learning scheduler to assign inference jobs across H100 and A100 GPUs, balancing throughput against heat buildup.
+- **[Big Data Analytics & Time Series Analysis](https://github.com/sanggitsaaran/Retail-Time-Series-Analytics)** — I compared sales patterns across retail stores, evaluated statistical and deep learning forecasts, and built an interactive dashboard to explore the results.
 
 <sub>Team coursework with Vetri-Namathey.</sub>
 
