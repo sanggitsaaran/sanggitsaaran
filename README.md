@@ -1,91 +1,60 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Sanggit%20Saaran%20K%20C%20S&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=AI/ML%20Engineer%20%7C%20Building%20Intelligent%20Systems&descAlignY=55&descSize=18"/>
 
-<br/>
+<img src="./profile-header.svg" width="100%" alt="Sanggit Saaran K C S | AI/ML Engineer · Agentic AI · Computer Vision · Full-Stack Engineering" />
 
-<!-- Dynamic Typing -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=700&height=100&lines=🎓+AI%2FML+Engineering+Student+%7C+8.52+CGPA;📄+2+IEEE+Published+Research+Papers;🏆+Multiple+National+Hackathon+Winner)](https://git.io/typing-svg)
-
-<br/>
+**Seeking full-time AI and machine learning engineering roles** · Coimbatore, India
 
 <!-- Social Badges -->
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-667eea?style=for-the-badge&logoColor=white)](https://sanggit-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-7968df?style=for-the-badge&logoColor=white)](https://sanggit-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanggit-saaran-k-c-s/)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanggitsaaran)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanggitkovai@gmail.com)
 
-<br/>
+<!-- Dynamic Typing -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&multiline=false&repeat=true&random=false&width=700&height=52&lines=🎓+AI%2FML+Engineering+Student+%7C+8.52+CGPA;📄+2+IEEE+Published+Research+Papers;🏆+Multiple+National+Hackathon+Winner)](https://sanggit-portfolio.vercel.app/)
 
-![Profile Views](https://komarev.com/ghpvc/?username=sanggitsaaran&color=667eea&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/sanggitsaaran?style=for-the-badge&color=667eea&labelColor=1a1b27&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=sanggitsaaran&color=7968df&style=for-the-badge&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/sanggitsaaran?style=for-the-badge&color=7968df&labelColor=1a1b27&logo=github)
 
 </div>
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" /> About Me
+I build AI systems that people can use, from an Android app that helps visually impaired users navigate to coding agents that run tests and ask for human review. I study computer science and AI at **Amrita Vishwa Vidyapeetham** and have published **two IEEE papers**.
 
-> **AI/ML engineering student** who builds complete systems — from data and models to deployed applications. I research thoroughly, build methodically, and don't quit on hard problems.
+**Course projects** ? Since Semester 6, my team and I have shared our course projects through [Vetri-Namathey](https://github.com/orgs/Vetri-Namathey/repositories). Browse our [team projects](#team-projects) or my [personal repositories](https://github.com/sanggitsaaran?tab=repositories).
 
-```javascript
-const sanggit = {
-    education: "B.Tech CSE - AI @ Amrita Vishwa Vidyapeetham",
-    cgpa: "8.52/10 (Semester 6)",
-    focus: ["Machine Learning", "Deep Learning", "Computer Vision", "NLP", "Gen-AI"],
-    publications: "2 IEEE Research Papers",
-    currently: "Building real-time AI systems & full-stack applications",
-    philosophy: "I don't sign up for things I can't deliver, and I don't stop until the problem is solved."
-};
+[Experience](#experience) · [Published research](#published-research) · [Team projects](#team-projects) · [Featured projects](#featured-projects) · [Contact](mailto:sanggitkovai@gmail.com)
+
+## Experience
+
+### AI Engineering Intern · DigiSignals India Private Limited
+
+**July – September 2026** · Python, Apache Kafka, Azure DevOps APIs
+
+I worked on a three-person team building a proof of concept for AI-assisted software delivery.
+
+- Built the coding agents and checkpoint service to generate code in a sandbox, run builds and tests, and route changes for review.
+- Implemented confidence thresholds and approval policies so the system could decide when to request human input.
+- Integrated local and cloud-hosted language models with Python services, Kafka and Azure DevOps. Helped test and demonstrate the complete workflow.
+
+<details>
+<summary>Review workflow</summary>
+
+```mermaid
+flowchart TD
+    A[Generate code in a sandbox] --> B[Run build and tests]
+    B --> C{Checkpoint service}
+    C -->|Policy allows| D[Automatic approval]
+    C -->|Review required| E[Human decision]
 ```
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanggitsaaran&custom_title=Contribution%20Graph&bg_color=0d1117&color=667eea&line=764ba2&point=fff&area_color=667eea&title_color=fff&area=true&hide_border=true" alt="Activity Graph" width="95%"/>
-</div>
+</details>
 
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" alt="Graduation Cap" width="30" /> Education
-
-<table>
-<tr>
-<td>
-
-### 🎓 B.Tech in Computer Science & Engineering
-**Specialization:** Artificial Intelligence  
-**Institution:** Amrita Vishwa Vidyapeetham, Coimbatore  
-**Duration:** Aug 2023 - Present  
-**CGPA:** `8.52/10` (as of Semester 6)
-
-</td>
-<td>
-
-<img src="https://img.shields.io/badge/CGPA-8.52%2F10-667eea?style=for-the-badge&logo=academia&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Semester-6th-764ba2?style=for-the-badge&logo=bookstack&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Briefcase.png" alt="Briefcase" width="30" /> Professional Experience
-
-<table>
-<tr>
-<td width="80">
-<img src="https://img.shields.io/badge/💼-667eea?style=for-the-badge" width="60"/>
-</td>
-<td>
-
-### Web Developer Intern @ TechZeeb Global Corp
+### Web Developer Intern at TechZeeb Global Corp
 **📅 Oct 2024 - Jul 2025** | Coimbatore, India
-
-</td>
-</tr>
-</table>
 
 - 🛒 Developed **production full-stack e-commerce platform** for Kovai Natural Farmers with role-based access control
 - 📊 Designed **admin dashboards** for automated order allocation and user onboarding workflows
@@ -93,6 +62,89 @@ const sanggit = {
 - ⚡ Resolved **critical race conditions** in order processing, ensuring data consistency for **100+ daily transactions**
 
 ---
+
+## Published research
+
+**[LLM-Integrated Bayesian Machine Learning Framework for Accelerated Perovskite Composition Discovery and Stability Optimization](https://ieeexplore.ieee.org/document/11723623)**<br/>
+RECCAP 2026 · [DOI](https://doi.org/10.1109/RECCAP69368.2026.11723623) · [Related team project](https://github.com/Vetri-Namathey/Bayesian-AI-System-for-Perovskite-Material-Prediction)
+
+**[Hand Gesture-Driven Speech Aid for Mute Individuals](https://ieeexplore.ieee.org/document/10957074)**<br/>
+ISED 2024 · [DOI](https://doi.org/10.1109/ISED63599.2024.10957074) · Our sensor-based system classified hand gestures with **90.91% accuracy** and converted them into speech.
+
+## Team projects
+
+Selected coursework from [Vetri-Namathey](https://github.com/Vetri-Namathey), our shared GitHub organization.
+
+| Project | What we explored |
+| --- | --- |
+| [LLM inference scheduling](https://github.com/Vetri-Namathey/Reinforcement-Learning) | How reinforcement learning can balance throughput and heat when assigning inference jobs across H100 and A100 GPUs. |
+| [3D brain tumor segmentation](https://github.com/Vetri-Namathey/Deep-Learning) | How to show uncertainty alongside a model’s predicted tumor boundaries. |
+| [Dysarthria acoustic fusion](https://github.com/Vetri-Namathey/Speech-Processing) | How to combine acoustic features to analyze speech affected by dysarthria. |
+| [Paraphrase detection](https://github.com/Vetri-Namathey/Natural-Language-Processing) | How six Siamese network architectures compare on semantic similarity. |
+
+[Browse all team repositories →](https://github.com/orgs/Vetri-Namathey/repositories)
+
+## Featured projects
+
+### [IRIS · Intelligent Real-world Interaction System](https://github.com/sanggitsaaran/IRIS_D-EYE)
+
+**Anokha TechFair 2026 · Software Track winner**<br/>
+An Android assistant for visually impaired users. IRIS combines YOLOv8 for object detection, Gemini 3 Flash for scene interpretation and ARCore for spatial context.
+
+### 🤖 LetterLift: AI Writing Assistant
+> Real-time AI writing assistant powered by **TinyLlama 1.1B** with 4-bit quantization
+
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+- ⚡ **Predictive autocompletion** and live grammatical feedback loops
+- 🚀 Optimized for **local inference** with minimal token generation delay
+- 📄 Multi-document management with responsive interface
+
+[Explore LetterLift →](https://github.com/sanggitsaaran/Letter_AI)
+
+---
+
+### 🖐️ Hand Gesture-Driven Speech Aid for Mute Individuals
+> **IEEE Published** — Sensor-based gesture recognition for speech assistance
+
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![KNN](https://img.shields.io/badge/KNN-FF6F00?style=flat-square&logo=scikit-learn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+- 🎯 **90.91% accuracy** using KNN classifier on sensor feature vectors
+- 🔊 End-to-end pipeline with serial communication, LCD feedback, and speaker output
+- 📄 Published at **ISED-2024 Conference** on IEEE Xplore
+
+[Read the IEEE paper →](https://ieeexplore.ieee.org/document/10957074)
+
+---
+
+### 🍎 Smart IoT-ML Food Monitoring System
+> Intelligent food monitoring platform for waste reduction
+
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+
+- 📊 **88.33% accuracy** using MobileNetV2 + SVM classifiers
+- 🔧 ESP32, MFRC522 RFID, DHT22 sensors with IP Webcam integration
+- 🤖 Automated spoilage detection with **GPT-4 powered recipe generation**
+
+[Explore the food monitoring system →](https://github.com/sanggitsaaran/Smart-IoT-ML-System-for-Food_Monitoring)
+
+<details>
+<summary><b>More builds · GramPulse, EcoNexus Protocol and ASL-to-Speech</b></summary>
+
+- **GramPulse** brings village sustainability data into a civic platform with a real-time Village Sustainability Index.
+- **EcoNexus Protocol** uses AI agents to negotiate logistics decisions with the goal of reducing transport emissions.
+- **ASL-to-Speech** supports two-way communication between signers and speakers using computer vision and speech recognition.
+
+</details>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" alt="Trophy" width="30" /> Achievements & Recognition
 
@@ -111,57 +163,49 @@ const sanggit = {
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" alt="Rocket" width="30" /> Featured Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="30" /> About Me
 
-<details open>
-<summary><b>🔥 Click to expand/collapse</b></summary>
-<br/>
+> **AI/ML engineering student** who builds complete systems — from data and models to deployed applications. I research thoroughly, build methodically, and don't quit on hard problems.
 
-### 🤖 LetterLift: AI Writing Assistant
-> Real-time AI writing assistant powered by **TinyLlama 1.1B** with 4-bit quantization
+```javascript
+const sanggit = {
+    education: "B.Tech CSE - AI @ Amrita Vishwa Vidyapeetham",
+    cgpa: "8.52/10 (Semester 7)",
+    focus: ["Agentic AI", "Machine Learning", "Deep Learning", "Computer Vision", "NLP", "Gen-AI"],
+    publications: "2 IEEE Research Papers",
+    currently: "Building real-time AI systems & full-stack applications",
+    philosophy: "I don't sign up for things I can't deliver, and I don't stop until the problem is solved."
+};
+```
 
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Graduation%20Cap.png" alt="Graduation Cap" width="30" /> Education
 
-- ⚡ **Predictive autocompletion** and live grammatical feedback loops
-- 🚀 Optimized for **local inference** with minimal token generation delay
-- 📄 Multi-document management with responsive interface
+<table>
+<tr>
+<td>
 
----
+### 🎓 B.Tech in Computer Science & Engineering
+**Specialization:** Artificial Intelligence<br/>
+**Institution:** Amrita Vishwa Vidyapeetham, Coimbatore<br/>
+**Duration:** Aug 2023 - Present<br/>
+**CGPA:** `8.52/10` (after completing Semester 7)
 
-### 🖐️ Hand Gesture-Driven Speech Aid for Mute Individuals
-> **IEEE Published** — Sensor-based gesture recognition for speech assistance
+</td>
+<td>
 
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![KNN](https://img.shields.io/badge/KNN-FF6F00?style=flat-square&logo=scikit-learn&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<img src="https://img.shields.io/badge/CGPA-8.52%2F10-7968df?style=for-the-badge&logo=academia&logoColor=white"/>
+<br/><br/>
+<img src="https://img.shields.io/badge/Semester-7th-338ca9?style=for-the-badge&logo=bookstack&logoColor=white"/>
 
-- 🎯 **90.91% accuracy** using KNN classifier on sensor feature vectors
-- 🔊 End-to-end pipeline with serial communication, LCD feedback, and speaker output
-- 📄 Published at **ISED-2024 Conference** on IEEE Xplore
-
----
-
-### 🍎 Smart IoT-ML Food Monitoring System
-> Intelligent food monitoring platform for waste reduction
-
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-
-- 📊 **88.33% accuracy** using MobileNetV2 + SVM classifiers
-- 🔧 ESP32, MFRC522 RFID, DHT22 sensors with IP Webcam integration
-- 🤖 Automated spoilage detection with **GPT-4 powered recipe generation**
-
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="30" /> Tech Stack
+
+**Agentic AI & infrastructure** · Coding agents, human review workflows, local and hosted LLMs, Apache Kafka, Azure DevOps APIs, REST APIs, ONNX and Wireshark
 
 <details open>
 <summary><b>🧠 Machine Learning & AI</b></summary>
@@ -215,16 +259,31 @@ const sanggit = {
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Chart" width="30" /> GitHub Stats
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Scroll.png" alt="Scroll" width="30" /> Certifications
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanggitsaaran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=667eea&icon_color=764ba2&text_color=C9D1D9&ring_color=667eea" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=sanggitsaaran&theme=tokyonight&hide_border=true&background=0D1117&stroke=667eea&ring=667eea&fire=764ba2&currStreakLabel=667eea&sideLabels=667eea" />
+[![Coursera](https://img.shields.io/badge/Neural_Networks_and_Deep_Learning-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/af78e48d75e597bf3cd6d0648a4177e2)
+[![Coursera](https://img.shields.io/badge/AI_for_Everyone-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/share/dcfc677985763ef1aff6f7ae5758d8ca)
+
+</div>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Chart" width="30" /> GitHub Stats
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sanggitsaaran&theme=tokyonight" alt="Activity Graph" width="95%"/>
+</div>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sanggitsaaran&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7968df&icon_color=338ca9&text_color=C9D1D9&ring_color=7968df" />
+<img width="49%" src="https://streak-stats.demolab.com/?user=sanggitsaaran&theme=tokyonight&hide_border=true&background=0D1117&stroke=7968df&ring=7968df&fire=338ca9&currStreakLabel=7968df&sideLabels=7968df" />
 
 <br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanggitsaaran&theme=tokyonight&hide_border=true&bg_color=0D1117&layout=compact&title_color=667eea" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanggitsaaran&theme=tokyonight&hide_border=true&bg_color=0D1117&layout=compact&title_color=7968df" />
 
 </div>
 
@@ -234,18 +293,7 @@ const sanggit = {
 
 <div align="center">
 
-![trophy](https://github-profile-trophy.vercel.app/?username=sanggitsaaran&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10)
-
-</div>
-
----
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Scroll.png" alt="Scroll" width="30" /> Certifications
-
-<div align="center">
-
-[![Coursera](https://img.shields.io/badge/Neural_Networks_and_Deep_Learning-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://www.coursera.org/)
-[![Coursera](https://img.shields.io/badge/AI_for_Everyone-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white)](https://www.coursera.org/)
+![trophy](https://github-trophies.vercel.app/?username=sanggitsaaran)
 
 </div>
 
@@ -265,13 +313,13 @@ const sanggit = {
 
 <div align="center">
 
-*Open to **research collaborations**, **AI/ML internships**, and **innovative projects**!*
+*Open to **research collaborations**, **full-time AI/ML engineering roles**, and **innovative projects**!*
 
 <br/>
 
 [![Email](https://img.shields.io/badge/📧_sanggitkovai@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanggitkovai@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanggit-saaran-k-c-s/)
-[![Portfolio](https://img.shields.io/badge/🌐_Visit_Portfolio-667eea?style=for-the-badge)](https://sanggit-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Visit_Portfolio-7968df?style=for-the-badge)](https://sanggit-portfolio.vercel.app/)
 
 </div>
 
@@ -292,6 +340,6 @@ const sanggit = {
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7968df,100:338ca9&height=120&section=footer"/>
 
 </div>

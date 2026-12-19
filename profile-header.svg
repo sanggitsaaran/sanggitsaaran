@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 230" role="img" aria-labelledby="title">
+<title id="title">Sanggit Saaran K C S · AI/ML Engineer</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081427"/><stop offset="1" stop-color="#201a48"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#9983ff"/><stop offset="1" stop-color="#52e6ef"/></linearGradient>
+</defs>
+<rect width="1080" height="230" rx="18" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="48" y="55" font-size="16" letter-spacing="4" font-weight="700" fill="#68e5ee">AI / ML ENGINEER</text>
+  <text x="45" y="126" font-size="56" font-weight="700" fill="#f5f7ff">Sanggit Saaran K C S</text>
+  <text x="48" y="177" font-size="23" fill="#c9cffa">Agentic AI   ·   Computer vision   ·   Full-stack engineering</text>
+</g>
+<g fill="none" stroke="url(#wave)" stroke-width="1.6">
+  <path opacity="0.350" d="M 684 101 C 788 101 790 -84 882 115 S 1018 35 1080 30"/>
+  <path opacity="0.375" d="M 684 103 C 788 103 790 -74 882 115 S 1018 42 1080 37"/>
+  <path opacity="0.400" d="M 684 105 C 788 105 790 -64 882 115 S 1018 49 1080 44"/>
+  <path opacity="0.425" d="M 684 107 C 788 107 790 -54 882 115 S 1018 56 1080 51"/>
+  <path opacity="0.450" d="M 684 109 C 788 109 790 -44 882 115 S 1018 63 1080 58"/>
+  <path opacity="0.475" d="M 684 111 C 788 111 790 -34 882 115 S 1018 70 1080 65"/>
+  <path opacity="0.500" d="M 684 113 C 788 113 790 -24 882 115 S 1018 77 1080 72"/>
+  <path opacity="0.525" d="M 684 115 C 788 115 790 -14 882 115 S 1018 84 1080 79"/>
+  <path opacity="0.550" d="M 684 117 C 788 117 790 -4 882 115 S 1018 91 1080 86"/>
+  <path opacity="0.575" d="M 684 119 C 788 119 790 6 882 115 S 1018 98 1080 93"/>
+  <path opacity="0.600" d="M 684 121 C 788 121 790 16 882 115 S 1018 105 1080 100"/>
+  <path opacity="0.625" d="M 684 123 C 788 123 790 26 882 115 S 1018 112 1080 107"/>
+  <path opacity="0.650" d="M 684 125 C 788 125 790 36 882 115 S 1018 119 1080 114"/>
+  <path opacity="0.675" d="M 684 127 C 788 127 790 46 882 115 S 1018 126 1080 121"/>
+  <path opacity="0.700" d="M 684 129 C 788 129 790 56 882 115 S 1018 133 1080 128"/>
+  <path opacity="0.725" d="M 684 131 C 788 131 790 66 882 115 S 1018 140 1080 135"/>
+  <path opacity="0.750" d="M 684 133 C 788 133 790 76 882 115 S 1018 147 1080 142"/>
+  <path opacity="0.775" d="M 684 135 C 788 135 790 86 882 115 S 1018 154 1080 149"/>
+  <path opacity="0.800" d="M 684 137 C 788 137 790 96 882 115 S 1018 161 1080 156"/>
+  <path opacity="0.825" d="M 684 139 C 788 139 790 106 882 115 S 1018 168 1080 163"/>
+  <path opacity="0.850" d="M 684 141 C 788 141 790 116 882 115 S 1018 175 1080 170"/>
+  <path opacity="0.875" d="M 684 143 C 788 143 790 126 882 115 S 1018 182 1080 177"/>
+  <path opacity="0.900" d="M 684 145 C 788 145 790 136 882 115 S 1018 189 1080 184"/>
+</g>
+<circle cx="882" cy="115" r="5" fill="#fff"/>
+<circle cx="882" cy="115" r="12" fill="none" stroke="#89edff">
+  <animate attributeName="r" values="9;24;9" dur="5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".9;.15;.9" dur="5s" repeatCount="indefinite"/>
+</circle>
+</svg>
