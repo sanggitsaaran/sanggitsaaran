@@ -22,7 +22,7 @@
 
 ---
 
-I build AI systems that people can use, from an Android app that helps visually impaired users navigate to coding agents that run tests and ask for human review. I study computer science and AI at **Amrita Vishwa Vidyapeetham** and have published **two IEEE papers**.
+I build AI systems that people can use, from an Android app that helps visually impaired users navigate to coding agents that wait for approval before generating and testing code. I study computer science and AI at **Amrita Vishwa Vidyapeetham** and have published **two IEEE papers**.
 
 [Experience](#experience) · [Published research](#published-research) · [Featured projects](#featured-projects) · [Repositories](https://github.com/sanggitsaaran?tab=repositories) · [Contact](mailto:sanggitkovai@gmail.com)
 
@@ -34,19 +34,20 @@ I build AI systems that people can use, from an Android app that helps visually 
 
 I worked on a three-person team building a proof of concept for AI-assisted software delivery.
 
-- Built the coding agents and checkpoint service to generate code in a sandbox, run builds and tests, and route changes for review.
-- Implemented confidence thresholds and approval policies so the system could decide when to request human input.
+- Built a checkpoint service that applies confidence thresholds and approval policies before code generation. When human review is required, the coding agents wait for approval.
+- Built coding agents that generate code in a sandbox after approval, then run builds and tests to validate the result.
 - Integrated local and cloud-hosted language models with Python services, Kafka and Azure DevOps. Helped test and demonstrate the complete workflow.
 
 <details>
-<summary>Review workflow</summary>
+<summary>Approval and code generation workflow</summary>
 
 ```mermaid
 flowchart TD
-    A[Generate code in a sandbox] --> B[Run build and tests]
-    B --> C{Checkpoint service}
-    C -->|Policy allows| D[Automatic approval]
-    C -->|Review required| E[Human decision]
+    A{Checkpoint service} -->|Review required| B{Human review}
+    B -->|Approved| C[Generate code in a sandbox]
+    B -->|Not approved| D[Do not generate code]
+    A -->|Automatic approval under policy| C
+    C --> E[Run build and tests]
 ```
 
 </details>
