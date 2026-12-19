@@ -24,9 +24,7 @@
 
 I build AI systems that people can use, from an Android app that helps visually impaired users navigate to coding agents that run tests and ask for human review. I study computer science and AI at **Amrita Vishwa Vidyapeetham** and have published **two IEEE papers**.
 
-**Course projects** ? Since Semester 6, my team and I have shared our course projects through [Vetri-Namathey](https://github.com/orgs/Vetri-Namathey/repositories). Browse our [team projects](#team-projects) or my [personal repositories](https://github.com/sanggitsaaran?tab=repositories).
-
-[Experience](#experience) · [Published research](#published-research) · [Team projects](#team-projects) · [Featured projects](#featured-projects) · [Contact](mailto:sanggitkovai@gmail.com)
+[Experience](#experience) · [Published research](#published-research) · [Featured projects](#featured-projects) · [Repositories](https://github.com/sanggitsaaran?tab=repositories) · [Contact](mailto:sanggitkovai@gmail.com)
 
 ## Experience
 
@@ -66,23 +64,10 @@ flowchart TD
 ## Published research
 
 **[LLM-Integrated Bayesian Machine Learning Framework for Accelerated Perovskite Composition Discovery and Stability Optimization](https://ieeexplore.ieee.org/document/11723623)**<br/>
-RECCAP 2026 · [DOI](https://doi.org/10.1109/RECCAP69368.2026.11723623) · [Related team project](https://github.com/Vetri-Namathey/Bayesian-AI-System-for-Perovskite-Material-Prediction)
+RECCAP 2026 · [DOI](https://doi.org/10.1109/RECCAP69368.2026.11723623)
 
 **[Hand Gesture-Driven Speech Aid for Mute Individuals](https://ieeexplore.ieee.org/document/10957074)**<br/>
 ISED 2024 · [DOI](https://doi.org/10.1109/ISED63599.2024.10957074) · Our sensor-based system classified hand gestures with **90.91% accuracy** and converted them into speech.
-
-## Team projects
-
-Selected coursework from [Vetri-Namathey](https://github.com/Vetri-Namathey), our shared GitHub organization.
-
-| Project | What we explored |
-| --- | --- |
-| [LLM inference scheduling](https://github.com/Vetri-Namathey/Reinforcement-Learning) | How reinforcement learning can balance throughput and heat when assigning inference jobs across H100 and A100 GPUs. |
-| [3D brain tumor segmentation](https://github.com/Vetri-Namathey/Deep-Learning) | How to show uncertainty alongside a model’s predicted tumor boundaries. |
-| [Dysarthria acoustic fusion](https://github.com/Vetri-Namathey/Speech-Processing) | How to combine acoustic features to analyze speech affected by dysarthria. |
-| [Paraphrase detection](https://github.com/Vetri-Namathey/Natural-Language-Processing) | How six Siamese network architectures compare on semantic similarity. |
-
-[Browse all team repositories →](https://github.com/orgs/Vetri-Namathey/repositories)
 
 ## Featured projects
 
@@ -136,6 +121,16 @@ An Android assistant for visually impaired users. IRIS combines YOLOv8 for objec
 - 🤖 Automated spoilage detection with **GPT-4 powered recipe generation**
 
 [Explore the food monitoring system →](https://github.com/sanggitsaaran/Smart-IoT-ML-System-for-Food_Monitoring)
+
+<details>
+<summary><b>Selected coursework in reinforcement learning and computer vision</b></summary>
+
+- **LLM inference scheduling** — We explored how to use a reinforcement learning scheduler to assign inference jobs across H100 and A100 GPUs, balancing throughput against heat buildup.
+- **3D brain tumor segmentation** — We paired predicted tumor boundaries with uncertainty estimates to show where the model was least confident.
+
+<sub>Team coursework with Vetri-Namathey.</sub>
+
+</details>
 
 <details>
 <summary><b>More builds · GramPulse, EcoNexus Protocol and ASL-to-Speech</b></summary>
